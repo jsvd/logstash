@@ -20,6 +20,7 @@ public class ByteBufferCleanerImpl implements ByteBufferCleaner {
     }
 
     @Override
+    @SuppressWarnings("removal") // Explicit unmapping is still needed on the Java 21 baseline.
     public void clean(MappedByteBuffer buffer) {
         unsafe.invokeCleaner(buffer);
     }

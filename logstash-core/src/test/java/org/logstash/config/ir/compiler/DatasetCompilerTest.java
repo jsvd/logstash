@@ -27,6 +27,7 @@ import org.jruby.runtime.ThreadContext;
 import org.junit.Test;
 import org.logstash.Event;
 import org.logstash.FieldReference;
+import org.logstash.RubyTestBase;
 import org.logstash.RubyUtil;
 import org.logstash.config.ir.CompiledPipeline;
 import org.logstash.config.ir.PipelineTestUtil;
@@ -36,7 +37,7 @@ import static org.hamcrest.CoreMatchers.is;
 import static org.hamcrest.CoreMatchers.nullValue;
 import static org.hamcrest.MatcherAssert.assertThat;
 
-public final class DatasetCompilerTest {
+public final class DatasetCompilerTest extends RubyTestBase {
 
     /**
      * Smoke test ensuring that output {@link Dataset} is compiled correctly.
